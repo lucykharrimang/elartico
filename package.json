@@ -1,0 +1,34 @@
+{
+  "name": "campana-artico",
+  "version": "1.0.0",
+  "description": "Campaña interactiva de concientización sobre el Ártico, cambio climático y comunidades Inuit",
+  "main": "index.html",
+  "scripts": {
+    "serve": "python -m http.server 8000",
+    "start": "http-server",
+    "dev": "npx http-server -c-1 -p 8000",
+    "build": "echo 'Build process not needed - Static site'",
+    "test": "echo 'Testing - Manual testing recommended'"
+  },
+  "keywords": [
+    "ártico",
+    "cambio climático",
+    "inuit",
+    "conciencia",
+    "sostenibilidad",
+    "educación"
+  ],
+  "author": "Campaña el norte también vive",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/usuario/campana-artico.git"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  }
+}

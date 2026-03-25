@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Campaña de concientización sobre el Ártico, cambio climático y comunidades Inuit">
+    <title>El norte también vive - Campaña Ártico</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;500;600&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS Propio -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- ============ SECCIÓN 1: HERO ============ -->
+    <header id="hero" class="hero section">
+        <!-- Nieve de fondo (animación) -->
+        <div class="snowfall" aria-hidden="true"></div>
+        
+        <div class="hero__container">
+            <div class="hero__content">
+                <div class="hero__text-box">
+                    <h1 class="hero__title">¡El norte también vive!</h1>
+                    
+                    <div class="hero__poem" role="button" tabindex="0" aria-label="Poema sobre el Ártico, click para ir a la sección de propósito">
+                        <p class="hero__poem-text">
+                            "Bajo el manto blanco del silencio ártico,<br>
+                            el hielo guarda memorias antiguas.<br>
+                            Cada grieta es un grito,<br>
+                            cada deshielo, un adiós."
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="hero__image">
+                    <img 
+                        src="https://img.freepik.com/foto-gratis/glaciar-noche-aurora-boreal-cielo_181624-25839.jpg?semt=ais_rp_50_assets&w=740&q=80" 
+                        alt="Paisaje ártico con hielo y aurora boreal"
+                        loading="lazy"
+                        class="hero__img">
+                </div>
+            </div>
+        </div>
+        
+        <!-- Indicador de desplazamiento -->
+        <div class="scroll-indicator" aria-hidden="true">
+            <span></span>
+        </div>
+    </header>
+
+    <!-- ============ SECCIÓN 2: GRID DE TARJETAS ============ -->
+    <section id="cards" class="cards section">
+        <div class="cards__container">
+            <h2 class="section-title">Entender el Ártico</h2>
+            
+            <div class="cards__grid">
+                <!-- Tarjeta 1: Cultura Inuit -->
+                <article class="card" data-card="inuit">
+                    <div class="card__image">
+                        <img 
+                            src="https://www.larutaoculta.com/wp-content/uploads/2020/04/pexels-svitalich-12017743.jpg" 
+                            alt="Comunidad Inuit"
+                            loading="lazy">
+                    </div>
+                    <div class="card__header">
+                        <h3 class="card__title">🏠 Cultura Inuit</h3>
+                    </div>
+                    <div class="card__content">
+                        <p>Los Inuit, pueblo milenario del Ártico, han desarrollado una conexión profunda con su entorno. Durante miles de años, perfeccionaron técnicas de supervivencia en uno de los ecosistemas más extremos del planeta. Su conocimiento ancestral es hoy crucial para entender cómo adaptarse a los cambios climáticos.</p>
+                        <div class="card__details">
+                            <h4>Datos importantes:</h4>
+                            <ul>
+                                <li>150,000+ Inuit distribuidos en Groenlandia, Canadá, Alaska y Rusia</li>
+                                <li>Idiomas tradicionales: Inuktitut y variantes</li>
+                                <li>Tradiciones de caza y pesca sostenibles de 4,000+ años</li>
+                                <li>Conocimiento ancestral sobre predicción climática</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+                
+                <!-- Tarjeta 2: Cambio Climático -->
+                <article class="card" data-card="climate">
+                    <div class="card__image">
+                        <img 
+                            src="https://ciencia.nasa.gov/wp-content/uploads/sites/2/2024/01/effectsbannernew-opt.webp" 
+                            alt="Efecto del cambio climático"
+                            loading="lazy">
+                    </div>
+                    <div class="card__header">
+                        <h3 class="card__title">🌍 Cambio Climático</h3>
+                    </div>
+                    <div class="card__content">
+                        <p>El cambio climático no es una amenaza futura: es una realidad presente. Las temperaturas en el Ártico se están elevando dos veces más rápido que el promedio global. Este fenómeno, conocido como "amplificación ártica", está transformando ecosistemas enteros.</p>
+                        <div class="card__details">
+                            <h4>Impactos observados:</h4>
+                            <ul>
+                                <li>Aumento de temperatura 2-3°C más rápido que áreas templadas</li>
+                                <li>Alteración de ciclos de reproducción de fauna</li>
+                                <li>Cambios en corrientes oceánicas</li>
+                                <li>Inestabilidad climática global resultante</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+                
+                <!-- Tarjeta 3: Calentamiento Global -->
+                <article class="card" data-card="warming">
+                    <div class="card__image">
+                        <img 
+                            src="https://editorial.aristeguinoticias.com/wp-content/uploads/2023/07/era-ebullicion-28072023.jpg" 
+                            alt="Océano ártico"
+                            loading="lazy">
+                    </div>
+                    <div class="card__header">
+                        <h3 class="card__title">🌡️ Calentamiento Global</h3>
+                    </div>
+                    <div class="card__content">
+                        <p>El norte es el termómetro del planeta. El Ártico absorbe más radiación solar debido al "efecto albedo" (el hielo blanco refleja luz, pero cuando se derrite, el océano oscuro la absorbe). Este ciclo retroalimentario acelera el calentamiento generando más deshielo.</p>
+                        <div class="card__details">
+                            <h4>Consecuencias globales:</h4>
+                            <ul>
+                                <li>Aumento del nivel del mar (26 cm en el último siglo)</li>
+                                <li>Cambios en patrones de lluvia mundial</li>
+                                <li>Mayor frecuencia de eventos climáticos extremos</li>
+                                <li>Liberación de metano subterráneo (efecto multiplicador)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+                
+                <!-- Tarjeta 4: Derretimiento del Hielo -->
+                <article class="card" data-card="melting">
+                    <div class="card__image">
+                        <img 
+                            src="https://cdn.agenciasinc.es/var/ezwebin_site/storage/images/_aliases/img_1col/en-exclusiva/embargos/el-deshielo-de-toda-la-antartida-aumentara-el-nivel-del-mar-en-60-metros/5493563-4-esl-MX/El-deshielo-de-toda-la-Antartida-aumentara-el-nivel-del-mar-en-60-metros.png" 
+                            alt="Derretimiento de hielo"
+                            loading="lazy">
+                    </div>
+                    <div class="card__header">
+                        <h3 class="card__title">❄️ Derretimiento del Hielo</h3>
+                    </div>
+                    <div class="card__content">
+                        <p>El hielo marino del Ártico se ha reducido en un 13% por década desde 1979. El hielo plurianual (que perdura años) ha disminuido en un 95%. Esto no solo amenaza la fauna ártica, sino que también desestabiliza sistemas climáticos regulados por el hielo durante milenios.</p>
+                        <div class="card__details">
+                            <h4>Datos alarmantes:</h4>
+                            <ul>
+                                <li>Extensión mínima de hielo en octubre 2023: 5.4 millones km²</li>
+                                <li>Pérdida anual acelerada desde 2000</li>
+                                <li>Algunos modelos predicen océano ártico libre de hielo en verano para 2050</li>
+                                <li>Impacto directo en osos polares y focas árticas</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ SECCIÓN 3: MÁS INFORMACIÓN ============ -->
+    <section id="more-info" class="more-info section">
+        <div class="more-info__container">
+            <h2 class="section-title">Profundiza en el tema</h2>
+            
+            
+    <!-- ============ SECCIÓN 4: MULTIMEDIA ============ -->
+    <section id="video" class="video-section section">
+        <div class="video-section__container">
+            <h2 class="section-title">Documental: Voces del Norte</h2>
+            
+            <div class="video-container">
+                <iframe 
+                    class="video-container__iframe"
+                    src="https://s3.us-east-1.amazonaws.com/escoolar.co/drive/richard/videosIA/proyectoabp2.mov" 
+                    title="Documental sobre el Ártico y el cambio climático"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen
+                    loading="lazy">
+                </iframe>
+            </div>
+            
+            <p class="video-section__description">
+                "Voces del Norte" es un documental que sigue a comunidades Inuit mientras documentan los cambios en su entorno. 
+                A través de sus perspectivas, entendemos la urgencia del cambio climático no como estadística, sino como experiencia vivida.
+            </p>
+        </div>
+    </section>
+
+    <!-- ============ SECCIÓN 5: REFLEXIÓN FINAL ============ -->
+    <section id="reflection" class="reflection section">
+        <div class="reflection__content">
+            <div class="reflection__image">
+                <img 
+                    src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200&h=600&fit=crop" 
+                    alt="Aurora boreal en el cielo ártico nocturno"
+                    loading="lazy">
+            </div>
+            
+            <div class="reflection__box">
+                <h2 class="reflection__title">Una Responsabilidad Compartida</h2>
+                <p class="reflection__text">
+                    "El hielo que se derrite hoy será el mar que suba mañana. Las comunidades que pierden su hogar hoy 
+                    son el espejo de nuestro futuro. Actuar ahora no es una opción, es nuestra responsabilidad con el planeta 
+                    y con quienes vendrán."
+                </p>
+                <p class="reflection__subtext">
+                    El cambio comienza con conciencia. El Ártico cuenta su historia. ¿Estamos listos para escuchar?
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ SECCIÓN 6: FOOTER ============ -->
+    <footer id="footer" class="footer">
+        <!-- Nieve de fondo -->
+        <div class="snowfall" aria-hidden="true"></div>
+        
+        <div class="footer__container">
+            <div class="footer__logo">
+                <div class="logo-circle">
+                    <i class="fas fa-snowflake"></i>
+                </div>
+                <h2 class="footer__title">El norte también vive</h2>
+            </div>
+            
+            <p class="footer__tagline">Campaña de concientización sobre el cambio climático y las comunidades del Ártico</p>
+            
+            <div class="footer__social">
+                <a href="#" aria-label="Facebook" class="social-link" target="_blank">
+                    <i class="fab fa-facebook"></i>
+                </a>
+                <a href="#" aria-label="Twitter" class="social-link" target="_blank">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" aria-label="Instagram" class="social-link" target="_blank">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" aria-label="LinkedIn" class="social-link" target="_blank">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+            </div>
+            
+            <div class="footer__mountains" aria-hidden="true"></div>
+            
+            <p class="footer__copyright">
+                © 2026 Campaña "El norte también vive" | Diseñado con ❄️ para el planeta
+            </p>
+        </div>
+    </footer>
+
+    <!-- ============ SECCIÓN 7: PROPÓSITO ============ -->
+    <section id="purpose" class="purpose section">
+        <div class="purpose__container">
+            <!-- Burbujas flotando -->
+            <div class="bubbles" aria-hidden="true"></div>
+            
+            <div class="purpose__header">
+                <h2 class="purpose__title">El norte también vive</h2>
+                <p class="purpose__subtitle">Nuestro propósito y visión</p>
+            </div>
+            
+            <div class="purpose__content">
+                <!-- Bloque 1: Texto izquierda, Imagen derecha -->
+                <div class="purpose__block purpose__block--left">
+                    <div class="purpose__text">
+                        <h3>¿Por qué esta campaña?</h3>
+                        <p>
+                            Decidimos crear esta campaña porque el Ártico no es solo un lugar remoto en un mapa. 
+                            Es el hogar de comunidades milenarias, el regulador del clima global, y el primer testigo 
+                            del cambio climático. Su voz debe ser escuchada.
+                        </p>
+                        <p>
+                            Durante años, el Ártico ha sido invisibilizado en discusiones sobre sostenibilidad. 
+                            Mientras sus habitantes enfrentan cambios drásticos en sus formas de vida, el mundo sigue 
+                            operando como si nada sucediera. Aquí, rompemos ese silencio.
+                        </p>
+                    </div>
+                    <div class="purpose__image">
+                        <img 
+                            src="https://images2.minutemediacdn.com/image/upload/c_fill,w_1200,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/mentalfloss/01k9w8gxewty3914jg7w.jpg" 
+                            alt="Poblado Inuit bajo la aurora boreal"
+                            loading="lazy">
+                    </div>
+                </div>
+                
+                <!-- Bloque 2: Imagen izquierda, Texto derecha -->
+                <div class="purpose__block purpose__block--right">
+                    <div class="purpose__image">
+                        <img 
+                            src="https://www.antarcticacruises.com/wp-content/uploads/2025/04/Arctic-Bear-4.jpg" 
+                            alt="Glaciares del Ártico"
+                            loading="lazy">
+                    </div>
+                    <div class="purpose__text">
+                        <h3>Nuestro propósito</h3>
+                        <p>
+                            Nuestro propósito es conectar tu realidad con la del norte. Mostrar que lo que ocurre 
+                            en el Ártico nos afecta a todos. Informar, emocionar y motivar a la acción.
+                        </p>
+                        <p>
+                            No queremos solo estadísticas: queremos humanizar la crisis. Queremos que veas los rostros 
+                            detrás de los números, que entiendas que cuando el Ártico deja de vivir, nosotros también dejamos 
+                            de vivir. Porque si el norte vive, nosotros también.
+                        </p>
+                        
+                        <div class="purpose__cta">
+                            <button id="scroll-to-hero" class="btn btn--secondary">
+                                <i class="fas fa-arrow-up"></i> Volver al inicio
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Script Principal -->
+    <script src="js/script.js"></script>
+</body>
+</html>
